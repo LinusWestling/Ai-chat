@@ -26,7 +26,7 @@ Spring Boot service that exposes a chat API backed by [OpenRouter](https://openr
    | Variable | Description |
    |----------|-------------|
    | `OPENROUTER_API_KEY` | Your OpenRouter API key (Bearer token). |
-   | `OPENROUTER_MODEL` | Model id, e.g. `meta-llama/llama-3.3-70b-instruct:free` or another id from the OpenRouter model list. |
+   | `OPENROUTER_MODEL` | Model id, e.g. `openai/gpt-4o-mini` |
 
    Use **one variable per line**, `KEY=value` form, **no spaces** around `=`, and **no** YAML-style `key: "value"` unless you match quoting rules Docker also accepts (the project loads `.env` for Spring; Docker tooling may read the same file).
 
