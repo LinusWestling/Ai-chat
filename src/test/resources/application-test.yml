@@ -1,0 +1,15 @@
+openrouter:
+  base-url: http://localhost:0
+  api-key: test
+  model: test-model
+  timeout-ms: 2000
+
+chat:
+  memory:
+    max-messages: 6
+
+personalities:
+  prompts:
+    coach: "You are a gym coach."
+    helper: "You are helpful."
+    nutritionist: "You are a nutritionist."
